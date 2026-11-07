@@ -1,5 +1,69 @@
 export const mockWorkshops = [
   {
+    slug: 'iiit-pune-drone-technology-workshop',
+    title: 'Workshop on Drone Technology & Flight Exploration',
+    institution: 'IIIT Pune',
+    location: 'Pune, Maharashtra',
+    date: '2026',
+    duration: '1 Day',
+    audience: 'Professionals, Army Personnel, IIT Students & Researchers',
+    attendees: 100,
+    topics: ['Drone Ecosystem & Evolution', 'ESC & Motor Dynamics', 'Practical Applications & Challenges', 'Hands-on Flying Operations'],
+    hardware: ['Custom Drones', 'Flight Controllers', 'RC Transmitters', 'ESC Assemblies'],
+    coverImage: '/workshops/iiit-pune-drone-technology/img1.jpg',
+    gallery: [
+      '/workshops/iiit-pune-drone-technology/img1.jpg',
+      '/workshops/iiit-pune-drone-technology/img2.jpg',
+      '/workshops/iiit-pune-drone-technology/img3.jpg',
+      '/workshops/iiit-pune-drone-technology/img4.jpg',
+      '/workshops/iiit-pune-drone-technology/img5.jpg'
+    ],
+    content: `**An insightful day of learning, interaction, and exploration of Drone Technology at IIIT Pune**
+
+I had the privilege of being invited to IIIT Pune to conduct a workshop on Drone Technology, bringing together an incredibly diverse audience, including working professionals, Army personnel, IIT students, and participants from various technical and professional backgrounds.
+
+**Interactive Discussion & Real-World Insights**
+What made this session truly special was the interactive nature of the discussion. Rather than keeping it limited to a conventional presentation, we explored different aspects of drone technology through an engaging exchange of ideas, questions, practical insights, and real-world experiences.
+
+We discussed various dimensions of the drone ecosystem, exploring its evolving technologies, practical applications, challenges, and future possibilities.
+
+**Hands-on Flying Session**
+One of the most exciting parts was the hands-on flying session, where participants got the opportunity to experience drone operations beyond theoretical knowledge.
+
+**Reflections**
+For me, the most rewarding part of conducting such sessions is not just sharing knowledge, but learning from the experiences, perspectives, and curiosity of the people in the room.
+
+A big thank you to the team at IIIT Pune for the invitation, warm hospitality, and for providing such a wonderful platform for knowledge sharing and technical interaction.
+
+Looking forward to many more opportunities to contribute to the growing drone and robotics ecosystem.`
+  },
+
+  {
+    slug: 'spectra-2026-aero-strike-mentoring',
+    title: 'Aero Strike Drone Challenge — Jury & Engineering Mentorship',
+    institution: 'Shalom Presidency School',
+    location: 'Gurugram, Haryana',
+    date: '28th Oct 2026',
+    duration: '1 Day',
+    audience: 'School Students, Young Innovators & Tech Enthusiasts',
+    attendees: 120,
+    topics: ['Drone Judging', 'Flight Maneuvers', 'UAV Safety Protocols', 'STEM & Robotics Mentorship'],
+    hardware: ['Custom Drones', 'Autonomous & FPV Quads'],
+    coverImage: '/workshops/spectra-2026-aero-strike/poster.jpg',
+    gallery: [
+      '/workshops/spectra-2026-aero-strike/poster.jpg'
+    ],
+    content: `**Jury & Mentorship Overview**
+
+Honoured to be cordially invited as the **Esteemed Judge & Drone Expert** for the **Aero Strike Drone Challenge** at **SPECTRA 2026** (Shalom Platform for Exploration, Creativity, Technology, Robotics & Automation), organized by Shalom Presidency School, Gurugram on 28th October 2026.
+
+**Mentoring the Next Generation:**
+- **Jury & Evaluation:** Evaluated young innovators on UAV design ingenuity, structural integrity, autonomous algorithms, and flight precision.
+- **Hands-on Guidance:** Interacted with students and upcoming roboticists, reviewing their drone prototypes and sharing practical engineering feedback.
+- **Field Lessons:** Bridged competitive experience with real-world knowledge from 100+ drone builds to inspire students to pursue hands-on aerospace engineering.`
+  },
+
+  {
     slug: 'mnit-jaipur-aeromodelling-workshop',
     title: 'One-Day Workshop on Aeromodelling and Drones',
     institution: 'MNIT (Malaviya National Institute of Technology)',
@@ -414,20 +478,6 @@ The packed classrooms, curious eyes, and engaged students made every moment wort
 ];
 
 export const mockCompetitions = [
-  {
-    slug: 'spectra-2026-aero-strike-drone-challenge',
-    event: 'SPECTRA 2026 - Aero Strike Drone Challenge',
-    institution: 'Shalom Presidency School, Gurugram',
-    year: '2026',
-    category: 'Drone Challenge / Robotics & Automation',
-    weightClass: 'Official Judge & Jury',
-    result: 'Esteemed Judge',
-    role: 'Drone Expert & Judge',
-    mainImage: '/competitions/spectra-2026-aero-strike/poster.jpg',
-    story: `Honoured to be cordially invited as the **Esteemed Judge & Drone Expert** for the **Aero Strike Drone Challenge** at **SPECTRA 2026** (Shalom Platform for Exploration, Creativity, Technology, Robotics & Automation), organized by Shalom Presidency School, Gurugram on 28th October 2026.
-
-Evaluating young innovators, reviewing autonomous and piloted UAV flight maneuvers, and sharing practical insights from building 100+ drones made this event truly memorable. A proud milestone transitioning from competitive arenas to mentoring and inspiring the next generation of engineers and pilots.`
-  },
 
   {
     slug: 'techutopia-uem-jaipur-drone-competition',
