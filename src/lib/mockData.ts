@@ -478,6 +478,42 @@ The packed classrooms, curious eyes, and engaged students made every moment wort
 ];
 
 export const mockCompetitions = [
+  {
+    slug: 'pecfest-pec-chandigarh-robowar-2026',
+    event: 'PECFEST 2026 - Robowar (Double Victory)',
+    institution: 'Punjab Engineering College (PEC), Chandigarh',
+    year: '2026',
+    category: 'RoboWar (Combat Robotics)',
+    weightClass: '8kg & 15kg Categories',
+    result: 'Double 1st Position (Winner 8kg & 15kg)',
+    role: 'Co-Founder & Builder, Karmayodha Bots',
+    mainImage: '/competitions/pec-chandigarh-robowar-2026/img1.jpg',
+    gallery: [
+      '/competitions/pec-chandigarh-robowar-2026/img1.jpg',
+      '/competitions/pec-chandigarh-robowar-2026/img2.jpg',
+      '/competitions/pec-chandigarh-robowar-2026/img3.jpg',
+      '/competitions/pec-chandigarh-robowar-2026/img4.jpg'
+    ],
+    story: `**DOUBLE VICTORY AT PEC CHANDIGARH | ROBOWAR 2026**
+
+Some victories are more special because of the engineering, countless iterations, and hard work that go behind them!
+
+Proud to share that we secured **1st Position in both the 8 KG and 15 KG Robowar categories** at PEC Chandigarh!
+
+**The Engineering Behind Combat Robotics:**
+Participating in an open-category Robowar competition was an exciting experience. Building a competitive combat robot is not just about making a machine that can fight; it requires a combination of multiple engineering disciplines.
+
+From mechanical design and structural strength to component selection, electronics integration, drive systems, and overall robot performance, every decision plays a crucial role on the battlefield.
+
+What made this competition even more exciting was the opportunity to put our engineering concepts to the test against other competitive teams.
+
+**Two categories. Two victories. One shared passion for engineering and robotics!**
+
+A big shoutout to everyone involved in making this achievement possible. Every design decision, modification, testing session, and challenge contributed to this result.
+
+Looking forward to building more, competing more, and pushing the boundaries of robotics!`
+  },
+
 
   {
     slug: 'techutopia-uem-jaipur-drone-competition',
