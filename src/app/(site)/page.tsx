@@ -135,7 +135,7 @@ export default function Home() {
       {/* IMPACT METRICS */}
       <section className="w-full border-b border-border/50 bg-background/80 backdrop-blur-md relative">
         <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-2 md:grid-cols-4 gap-8">
-          <MetricItem icon={<Plane />} value="100+" label="Drone Builds" delay={0.1} />
+          <MetricItem icon={<Plane />} value="300+" label="Drone Builds" delay={0.1} />
           <MetricItem icon={<Trophy />} value="80+" label="Robotics Wins" delay={0.2} />
           <MetricItem icon={<Users />} value="50+" label="Workshops" delay={0.3} />
           <MetricItem icon={<Cpu />} value="3+" label="International Podiums" delay={0.4} />

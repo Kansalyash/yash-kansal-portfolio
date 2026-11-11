@@ -60,7 +60,7 @@ Honoured to be cordially invited as the **Esteemed Judge & Drone Expert** for th
 **Mentoring the Next Generation:**
 - **Jury & Evaluation:** Evaluated young innovators on UAV design ingenuity, structural integrity, autonomous algorithms, and flight precision.
 - **Hands-on Guidance:** Interacted with students and upcoming roboticists, reviewing their drone prototypes and sharing practical engineering feedback.
-- **Field Lessons:** Bridged competitive experience with real-world knowledge from 100+ drone builds to inspire students to pursue hands-on aerospace engineering.`
+- **Field Lessons:** Bridged competitive experience with real-world knowledge from 300+ drone builds to inspire students to pursue hands-on aerospace engineering.`
   },
 
   {
