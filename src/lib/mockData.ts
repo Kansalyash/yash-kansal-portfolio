@@ -491,7 +491,10 @@ export const mockCompetitions = [
     gallery: [
       '/competitions/techfest-iit-bombay-robowars-2026/img1.jpg',
       '/competitions/techfest-iit-bombay-robowars-2026/img2.jpg',
-      '/competitions/techfest-iit-bombay-robowars-2026/img3.jpg'
+      '/competitions/techfest-iit-bombay-robowars-2026/img3.jpg',
+      '/competitions/techfest-iit-bombay-robowars-2026/img4.jpg',
+      '/competitions/techfest-iit-bombay-robowars-2026/img5.jpg',
+      '/competitions/techfest-iit-bombay-robowars-2026/img6.jpg'
     ],
     story: `3 Days. 30 Kilograms. Second Prize at IIT Bombay. 🤖🏆
 
