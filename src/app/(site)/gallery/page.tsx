@@ -20,7 +20,7 @@ export default function GalleryPage() {
     if (c.gallery) c.gallery.forEach(img => { if (!allImages.includes(img)) allImages.push(img) });
   });
 
-  // Collect videos from projects and workshops
+  // Collect videos from projects, workshops, and competitions
   const allVideos: string[] = [];
   mockProjects.forEach(p => {
     if (p.videoUrl) allVideos.push(p.videoUrl);
@@ -28,6 +28,12 @@ export default function GalleryPage() {
   mockWorkshops.forEach(w => {
     // @ts-ignore
     if (w.videoUrl && !allVideos.includes(w.videoUrl)) allVideos.push(w.videoUrl);
+  });
+  mockCompetitions.forEach(c => {
+    // @ts-ignore
+    if (c.videoUrl && !allVideos.includes(c.videoUrl)) allVideos.push(c.videoUrl);
+    // @ts-ignore
+    if (c.videos) c.videos.forEach((vid: string) => { if (!allVideos.includes(vid)) allVideos.push(vid); });
   });
 
   return (

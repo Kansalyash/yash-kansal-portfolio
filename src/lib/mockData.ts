@@ -496,6 +496,11 @@ export const mockCompetitions = [
       '/competitions/techfest-iit-bombay-robowars-2026/img5.jpg',
       '/competitions/techfest-iit-bombay-robowars-2026/img6.jpg'
     ],
+    videos: [
+      '/competitions/techfest-iit-bombay-robowars-2026/video1.mp4',
+      '/competitions/techfest-iit-bombay-robowars-2026/video2.mp4',
+      '/competitions/techfest-iit-bombay-robowars-2026/video3.mp4'
+    ],
     story: `3 Days. 30 Kilograms. Second Prize at IIT Bombay. 🤖🏆
 
 Some robots are built in months. Ours had three days.

@@ -95,6 +95,28 @@ export default async function CompetitionDetailPage({ params }: { params: Promis
           </div>
         </div>
       )}
+
+      {/* @ts-ignore */}
+      {comp.videos && comp.videos.length > 0 && (
+        <div className="max-w-5xl mx-auto mt-16 pt-16 border-t border-border/50">
+          <h2 className="text-2xl font-bold font-mono uppercase tracking-widest text-foreground mb-8">Arena Videos</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {/* @ts-ignore */}
+            {comp.videos.map((vid: string, idx: number) => (
+              <div key={idx} className="rounded-xl overflow-hidden border border-border shadow-2xl bg-black">
+                <p className="text-xs font-mono text-accent uppercase tracking-widest px-4 pt-3 pb-2 border-b border-border/50">Clip {idx + 1}</p>
+                <video
+                  src={vid}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="w-full h-auto block"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </article>
   );
 }
