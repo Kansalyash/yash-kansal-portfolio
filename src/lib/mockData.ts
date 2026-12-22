@@ -479,6 +479,44 @@ The packed classrooms, curious eyes, and engaged students made every moment wort
 
 export const mockCompetitions = [
   {
+    slug: 'techfest-iit-bombay-robowars-2026',
+    event: 'Techfest 2026 - International Robowars (30 KG)',
+    institution: 'IIT Bombay',
+    year: '2026',
+    category: 'International Robowars',
+    weightClass: '30kg Category',
+    result: '2nd Prize (1st Runner Up, ₹39,000)',
+    role: 'Team Lead & Builder, Karmayodha Bots',
+    mainImage: '/competitions/techfest-iit-bombay-robowars-2026/img1.jpg',
+    gallery: [
+      '/competitions/techfest-iit-bombay-robowars-2026/img1.jpg',
+      '/competitions/techfest-iit-bombay-robowars-2026/img2.jpg',
+      '/competitions/techfest-iit-bombay-robowars-2026/img3.jpg'
+    ],
+    story: `3 Days. 30 Kilograms. Second Prize at IIT Bombay. 🤖🏆
+
+Some robots are built in months. Ours had three days.
+
+In those three days we designed, built and readied a 30 kg combat robot, took it into the RoboWar arena at Techfest, IIT Bombay, and came home with second prize (1st Runner Up, ₹39,000).
+
+About the event
+Techfest is IIT Bombay's annual science and technology festival, billed as Asia's largest, with a footfall of over 1,80,000. Its International Robowars is one of its biggest attractions: remote-controlled combat robots, built by teams in different weight classes, face off head-to-head inside a protective arena. It tests design, strength, control and, above all, a team's nerve.
+
+The story behind the bot
+Three days left no room for perfection, only for decisions. Every part had to earn its place, and every problem had to be solved the moment it appeared. Somewhere between the first sketch and the final bolt, this machine stopped being just a project.
+
+Its design draws inspiration from nature. Nature builds nothing without purpose: strength where it's needed, protection where it matters. We are part of nature ourselves, so perhaps it's only natural that we learn from it when we create. That's why this bot will always be special to me.
+
+My journey
+I've spent the last three years in compact robotics, and leading this work has been a real pleasure. I enjoy it as much as ever: the late nights, the failures, and that moment when something finally moves the way you imagined.
+
+Thank you
+No robot is built alone. To my team and teammates, thank you for building beside me, backing me and inspiring me. This prize belongs to all of us.
+
+On to the next arena. ⚙️`
+  },
+
+  {
     slug: 'pecfest-pec-chandigarh-robowar-2026',
     event: 'PECFEST 2026 - Robowar (Double Victory)',
     institution: 'Punjab Engineering College (PEC), Chandigarh',
