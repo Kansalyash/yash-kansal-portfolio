@@ -37,13 +37,19 @@ export default function CompetitionsPage() {
                   autoPlay
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-              ) : (
+              ) : comp.mainImage ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   src={comp.mainImage}
                   alt={comp.event}
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
+              ) : (
+                <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-accent/20 via-background to-card p-6 text-center">
+                  <Trophy className="w-12 h-12 text-accent mb-3 group-hover:scale-110 transition-transform duration-500" />
+                  <p className="font-mono text-xs uppercase tracking-widest text-accent font-bold">{comp.year} · {comp.category}</p>
+                  <p className="text-sm font-semibold text-foreground/80 mt-2 line-clamp-2">{comp.event}</p>
+                </div>
               )}
             </div>
             <div className="p-6">

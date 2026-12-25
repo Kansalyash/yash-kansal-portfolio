@@ -479,6 +479,40 @@ The packed classrooms, curious eyes, and engaged students made every moment wort
 
 export const mockCompetitions = [
   {
+    slug: 'technex-2026-nagpur-robotics',
+    event: 'TECHNEX 2026 - Robotics Competition',
+    institution: 'St. Vincent Pallotti College of Engineering & Technology, Nagpur',
+    year: '2026',
+    category: 'Robotics Competition',
+    weightClass: 'Open Category',
+    result: '1st & 2nd Position (Champions & Runners-Up)',
+    role: 'Team Lead & Builder, Karmayodha Bots',
+    mainImage: '',
+    story: `🏆 Two Podium Finishes. One Incredible Team. Another Milestone in Our Robotics Journey!
+
+I’m immensely proud to share that our team secured both 1st and 2nd positions in the Robotics Competition at TECHNEX 2026, hosted by St. Vincent Pallotti College of Engineering & Technology, Nagpur.
+
+🥇 1st Position – Champions
+🥈 2nd Position – Runners-Up
+
+Securing both top positions in the same competition is a particularly special achievement for us. It reflects the countless hours of designing, fabrication, testing, troubleshooting, and continuous improvement that went into building our robots.
+
+Our team was honoured with prize money, trophies, winning certificates, and certificates of appreciation. What made this moment even more memorable was the recognition and appreciation our entire team received from the institution.
+
+Behind every successful robot is a team that refused to give up when things didn't go as planned. Every technical failure taught us something, every challenge strengthened our coordination, and every competition pushed us to become better engineers.
+
+A heartfelt thank you to the faculty, coordinators, and organizing committee of St. Vincent Pallotti College of Engineering & Technology, Nagpur, for their warm hospitality, encouragement, and for providing such a wonderful platform for robotics enthusiasts.
+
+And to my incredible team, this achievement belongs to each one of you. Your dedication, determination, and passion for engineering made this possible.
+
+The trophies will always remind us of what we achieved, but the journey will remind us of what we are capable of achieving together.
+
+Another city, another competition, another unforgettable chapter in our robotics journey. 🚀
+
+We keep building. We keep learning. We keep winning.`
+  },
+
+  {
     slug: 'techfest-iit-bombay-robowars-2026',
     event: 'Techfest 2026 - International Robowars (30 KG)',
     institution: 'IIT Bombay',
