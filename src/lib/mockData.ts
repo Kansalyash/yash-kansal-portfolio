@@ -597,6 +597,38 @@ The packed classrooms, curious eyes, and engaged students made every moment wort
 
 export const mockCompetitions = [
   {
+    slug: 'thapar-robowars-15kg-2026',
+    event: '15 kg Combat Robotics (RoboWars) - Clean Sweep',
+    institution: 'Thapar Institute of Engineering & Technology, Patiala',
+    year: '2026',
+    category: 'RoboWars (Combat Robotics)',
+    weightClass: '15kg Category',
+    result: 'Clean Sweep — 1st, 2nd & 3rd Position',
+    role: 'Lead — Design, Electronics & Assembly, Karmayodha Bots',
+    mainImage: '/competitions/thapar-robowars-15kg-2026/img1.jpg',
+    gallery: [
+      '/competitions/thapar-robowars-15kg-2026/img1.jpg',
+      '/competitions/thapar-robowars-15kg-2026/img2.jpg',
+      '/competitions/thapar-robowars-15kg-2026/img3.jpg'
+    ],
+    story: `🏆 A Clean Sweep at Thapar Institute of Engineering and Technology, Patiala.
+
+Proud to share that our team secured all three podium positions in the 15 kg Combat Robotics (RoboWars) competition.
+
+🥇 1st Position
+🥈 2nd Position
+🥉 3rd Position
+
+After a month of preparation, designing, and customizing our robots according to the competition rulebook, seeing our efforts turn into three trophies was incredibly rewarding.
+
+I led the robot design, electronic component selection, and electronics assembly. What made this achievement even more special was working alongside my college juniors, whose dedication and enthusiasm made this victory possible.
+
+Grateful to the organizers at Thapar Institute and my incredible team for making this an unforgettable experience.
+
+Built together, competed together, and won together.`
+  },
+
+  {
     slug: 'technex-2026-nagpur-robotics',
     event: 'TECHNEX 2026 - Robotics Competition',
     institution: 'St. Vincent Pallotti College of Engineering & Technology, Nagpur',
