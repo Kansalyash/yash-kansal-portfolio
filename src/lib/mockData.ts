@@ -1,5 +1,61 @@
 export const mockWorkshops = [
   {
+    slug: 'iit-roorkee-drone-workshop-2026',
+    title: 'Drone Technology Workshop at IIT Roorkee',
+    institution: 'IIT Roorkee',
+    location: 'Roorkee, Uttarakhand',
+    date: '2026',
+    duration: '8 Hours (1 Day)',
+    audience: 'Students, Professionals & Drone Enthusiasts',
+    attendees: 30,
+    topics: [
+      'Principles of Flight',
+      'Drone Types & Applications',
+      'Component Selection & Compatibility',
+      'Drone Assembly & Hardware Integration',
+      'Flight Controller Setup & Calibration',
+      'Troubleshooting & Pre-Flight Checks',
+      'Hands-on Drone Flying'
+    ],
+    hardware: ['Custom FPV & Quadcopter Drones', 'Flight Controllers', 'RC Transmitters', 'Mission Planner'],
+    coverImage: '/workshops/iit-roorkee-drone-workshop-2026/img2.jpg',
+    gallery: [
+      '/workshops/iit-roorkee-drone-workshop-2026/img1.jpg',
+      '/workshops/iit-roorkee-drone-workshop-2026/img2.jpg',
+      '/workshops/iit-roorkee-drone-workshop-2026/img3.jpg'
+    ],
+    content: `🚁 From Understanding How Drones Fly to Building One — An Incredible Experience at IIT Roorkee!
+
+I had the privilege of being invited to the Indian Institute of Technology (IIT) Roorkee to conduct an intensive 8-hour hands-on workshop on Drone Technology, taking participants through a complete learning journey from fundamental concepts to advanced practical implementation.
+
+One of my primary objectives was to help participants develop the technical understanding and confidence to design, assemble, configure, and fly their own drones independently.
+
+Throughout the workshop, we explored:
+- Fundamentals of drone technology and principles of flight
+- Different types of drones and their real-world applications
+- Detailed understanding of individual drone components and their functionality
+- Component selection, compatibility, and performance considerations
+- Drone assembly, electrical connections, and hardware integration
+- Flight controller configuration, software setup, and calibration
+- Troubleshooting and pre-flight safety checks
+- Practical drone flying and flight control exercises
+
+The highlight of the workshop was undoubtedly the hands-on flying session, where participants experienced how the engineering concepts discussed throughout the day translated into actual flight.
+
+Seeing their excitement, curiosity, and growing confidence as they progressed from understanding individual components to operating a complete drone was incredibly rewarding.
+
+I also shared dedicated study materials and technical resources to support their continued learning and enable them to explore drone development beyond the workshop.
+
+As someone passionate about UAV technology and technical education, I strongly believe that the best way to understand engineering is to experience it firsthand — by building, experimenting, making mistakes, and improving.
+
+My sincere gratitude to IIT Roorkee and the organizing team for inviting me and providing this wonderful opportunity to share my knowledge and practical industry experience with such enthusiastic learners.
+
+Looking forward to conducting more such workshops across institutions and contributing to the development of future UAV engineers and innovators.
+
+The greatest satisfaction as a trainer is seeing curiosity turn into capability. 🚀`
+  },
+
+  {
     slug: 'iiit-pune-drone-technology-workshop',
     title: 'Workshop on Drone Technology & Flight Exploration',
     institution: 'IIIT Pune',
