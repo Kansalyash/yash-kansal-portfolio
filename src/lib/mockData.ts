@@ -1,5 +1,65 @@
 export const mockWorkshops = [
   {
+    slug: 'iit-roorkee-robotics-iot-workshop-2026',
+    title: 'Robotics & IoT Workshop at IIT Roorkee',
+    institution: 'IIT Roorkee',
+    location: 'Roorkee, Uttarakhand',
+    date: '2026',
+    duration: '8 Hours (1 Day)',
+    audience: 'Students, Professionals & Tech Enthusiasts',
+    attendees: 30,
+    topics: [
+      'Robotics & IoT Architecture',
+      'Electronics & Embedded Systems',
+      'Microcontrollers & Programming',
+      'Sensor Interfacing & Actuators',
+      'Hardware-Software Integration',
+      'Automation & Project Building',
+      'Troubleshooting & Debugging'
+    ],
+    hardware: ['Microcontrollers', 'Sensors & Actuators', 'Embedded Circuits', 'IoT Modules'],
+    coverImage: '/workshops/iit-roorkee-robotics-iot-workshop-2026/img1.jpg',
+    videoUrl: '/workshops/iit-roorkee-robotics-iot-workshop-2026/video.mp4',
+    gallery: [
+      '/workshops/iit-roorkee-robotics-iot-workshop-2026/img1.jpg'
+    ],
+    content: `🤖 From Circuits to Connected Systems — Empowering Innovation Through Robotics and IoT at IIT Roorkee!
+
+Following an exciting day of drone technology training, I had the pleasure of conducting another 8-hour intensive hands-on workshop on Robotics and the Internet of Things (IoT) at the Indian Institute of Technology (IIT) Roorkee.
+
+The workshop was designed to take participants from the very fundamentals of IoT and robotics to developing practical, functional projects through a structured, application-oriented learning approach.
+
+The idea was simple — to help participants understand how hardware, software, sensors, and connectivity come together to create intelligent and automated systems.
+
+Throughout the session, we covered:
+- Introduction to Robotics and the Internet of Things (IoT)
+- Understanding IoT architecture and real-world applications
+- Fundamentals of electronics and embedded systems
+- Introduction to microcontrollers and programming
+- Sensor interfacing and actuator control
+- Hardware and software integration
+- Automation and intelligent decision-making
+- Step-by-step project development, from basic exercises to advanced applications
+- Practical troubleshooting, debugging, and problem-solving
+
+What made this workshop particularly memorable was the enthusiasm and active involvement of the participants. Watching them experiment with circuits, debug their programs, collaborate with their peers, and finally see their projects come to life was a truly fulfilling experience.
+
+The smiles in these pictures perfectly capture the energy and excitement of the session!
+
+To ensure that the learning continued beyond the classroom, I also shared study materials and technical resources that participants could refer to while developing their own projects.
+
+For me, conducting technical workshops has always been about creating an environment where learners feel confident enough to question, experiment, explore, and innovate independently.
+
+A heartfelt thank you to IIT Roorkee, the organizing committee, and all the participants for making these two days of technical learning such a memorable experience.
+
+Two days. Sixteen hours. Two exciting domains. One shared passion for engineering and innovation.
+
+Grateful for the opportunity to share my knowledge, exchange ideas, and contribute to the growing community of future engineers and technology enthusiasts.
+
+Looking forward to many more such learning experiences! 🚀`
+  },
+
+  {
     slug: 'iit-roorkee-drone-workshop-2026',
     title: 'Drone Technology Workshop at IIT Roorkee',
     institution: 'IIT Roorkee',
