@@ -1,9 +1,9 @@
 export const mockWorkshops = [
   {
-    slug: 'iit-roorkee-robotics-iot-workshop-2026',
-    title: 'Robotics & IoT Workshop at IIT Roorkee',
-    institution: 'IIT Roorkee',
-    location: 'Roorkee, Uttarakhand',
+    slug: 'iit-kanpur-robotics-iot-workshop-2026',
+    title: 'Robotics & IoT Workshop at IIT Kanpur',
+    institution: 'IIT Kanpur',
+    location: 'Kanpur, Uttar Pradesh',
     date: '2026',
     duration: '8 Hours (1 Day)',
     audience: 'Students, Professionals & Tech Enthusiasts',
@@ -18,14 +18,14 @@ export const mockWorkshops = [
       'Troubleshooting & Debugging'
     ],
     hardware: ['Microcontrollers', 'Sensors & Actuators', 'Embedded Circuits', 'IoT Modules'],
-    coverImage: '/workshops/iit-roorkee-robotics-iot-workshop-2026/img1.jpg',
-    videoUrl: '/workshops/iit-roorkee-robotics-iot-workshop-2026/video.mp4',
+    coverImage: '/workshops/iit-kanpur-robotics-iot-workshop-2026/img1.jpg',
+    videoUrl: '/workshops/iit-kanpur-robotics-iot-workshop-2026/video.mp4',
     gallery: [
-      '/workshops/iit-roorkee-robotics-iot-workshop-2026/img1.jpg'
+      '/workshops/iit-kanpur-robotics-iot-workshop-2026/img1.jpg'
     ],
-    content: `🤖 From Circuits to Connected Systems — Empowering Innovation Through Robotics and IoT at IIT Roorkee!
+    content: `🤖 From Circuits to Connected Systems — Empowering Innovation Through Robotics and IoT at IIT Kanpur!
 
-Following an exciting day of drone technology training, I had the pleasure of conducting another 8-hour intensive hands-on workshop on Robotics and the Internet of Things (IoT) at the Indian Institute of Technology (IIT) Roorkee.
+Following an exciting day of drone technology training, I had the pleasure of conducting another 8-hour intensive hands-on workshop on Robotics and the Internet of Things (IoT) at the Indian Institute of Technology (IIT) Kanpur.
 
 The workshop was designed to take participants from the very fundamentals of IoT and robotics to developing practical, functional projects through a structured, application-oriented learning approach.
 
@@ -50,7 +50,7 @@ To ensure that the learning continued beyond the classroom, I also shared study 
 
 For me, conducting technical workshops has always been about creating an environment where learners feel confident enough to question, experiment, explore, and innovate independently.
 
-A heartfelt thank you to IIT Roorkee, the organizing committee, and all the participants for making these two days of technical learning such a memorable experience.
+A heartfelt thank you to IIT Kanpur, the organizing committee, and all the participants for making these two days of technical learning such a memorable experience.
 
 Two days. Sixteen hours. Two exciting domains. One shared passion for engineering and innovation.
 
@@ -60,10 +60,10 @@ Looking forward to many more such learning experiences! 🚀`
   },
 
   {
-    slug: 'iit-roorkee-drone-workshop-2026',
-    title: 'Drone Technology Workshop at IIT Roorkee',
-    institution: 'IIT Roorkee',
-    location: 'Roorkee, Uttarakhand',
+    slug: 'iit-kanpur-drone-workshop-2026',
+    title: 'Drone Technology Workshop at IIT Kanpur',
+    institution: 'IIT Kanpur',
+    location: 'Kanpur, Uttar Pradesh',
     date: '2026',
     duration: '8 Hours (1 Day)',
     audience: 'Students, Professionals & Drone Enthusiasts',
@@ -78,15 +78,15 @@ Looking forward to many more such learning experiences! 🚀`
       'Hands-on Drone Flying'
     ],
     hardware: ['Custom FPV & Quadcopter Drones', 'Flight Controllers', 'RC Transmitters', 'Mission Planner'],
-    coverImage: '/workshops/iit-roorkee-drone-workshop-2026/img2.jpg',
+    coverImage: '/workshops/iit-kanpur-drone-workshop-2026/img2.jpg',
     gallery: [
-      '/workshops/iit-roorkee-drone-workshop-2026/img1.jpg',
-      '/workshops/iit-roorkee-drone-workshop-2026/img2.jpg',
-      '/workshops/iit-roorkee-drone-workshop-2026/img3.jpg'
+      '/workshops/iit-kanpur-drone-workshop-2026/img1.jpg',
+      '/workshops/iit-kanpur-drone-workshop-2026/img2.jpg',
+      '/workshops/iit-kanpur-drone-workshop-2026/img3.jpg'
     ],
-    content: `🚁 From Understanding How Drones Fly to Building One — An Incredible Experience at IIT Roorkee!
+    content: `🚁 From Understanding How Drones Fly to Building One — An Incredible Experience at IIT Kanpur!
 
-I had the privilege of being invited to the Indian Institute of Technology (IIT) Roorkee to conduct an intensive 8-hour hands-on workshop on Drone Technology, taking participants through a complete learning journey from fundamental concepts to advanced practical implementation.
+I had the privilege of being invited to the Indian Institute of Technology (IIT) Kanpur to conduct an intensive 8-hour hands-on workshop on Drone Technology, taking participants through a complete learning journey from fundamental concepts to advanced practical implementation.
 
 One of my primary objectives was to help participants develop the technical understanding and confidence to design, assemble, configure, and fly their own drones independently.
 
@@ -108,7 +108,7 @@ I also shared dedicated study materials and technical resources to support their
 
 As someone passionate about UAV technology and technical education, I strongly believe that the best way to understand engineering is to experience it firsthand — by building, experimenting, making mistakes, and improving.
 
-My sincere gratitude to IIT Roorkee and the organizing team for inviting me and providing this wonderful opportunity to share my knowledge and practical industry experience with such enthusiastic learners.
+My sincere gratitude to IIT Kanpur and the organizing team for inviting me and providing this wonderful opportunity to share my knowledge and practical industry experience with such enthusiastic learners.
 
 Looking forward to conducting more such workshops across institutions and contributing to the development of future UAV engineers and innovators.
 
