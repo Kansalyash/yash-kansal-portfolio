@@ -106,7 +106,9 @@ The enthusiasm and curiosity of everyone in the room made the session both enjoy
     coverImage: '/workshops/sgt-drone-mapping-workshop-2026/img1.jpg',
     gallery: [
       '/workshops/sgt-drone-mapping-workshop-2026/img1.jpg',
-      '/workshops/sgt-drone-mapping-workshop-2026/img2.jpg'
+      '/workshops/sgt-drone-mapping-workshop-2026/img2.jpg',
+      '/workshops/sgt-drone-mapping-workshop-2026/img3.jpg',
+      '/workshops/sgt-drone-mapping-workshop-2026/img4.jpg'
     ],
     content: `**Workshop Overview**
 
