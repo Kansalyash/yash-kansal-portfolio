@@ -487,7 +487,13 @@ export const mockCompetitions = [
     weightClass: 'Open Category',
     result: '1st & 2nd Position (Champions & Runners-Up)',
     role: 'Team Lead & Builder, Karmayodha Bots',
-    mainImage: '',
+    mainImage: '/competitions/technex-2026-nagpur-robotics/img1.jpg',
+    gallery: [
+      '/competitions/technex-2026-nagpur-robotics/img1.jpg',
+      '/competitions/technex-2026-nagpur-robotics/img2.jpg',
+      '/competitions/technex-2026-nagpur-robotics/img3.jpg',
+      '/competitions/technex-2026-nagpur-robotics/img4.jpg'
+    ],
     story: `🏆 Two Podium Finishes. One Incredible Team. Another Milestone in Our Robotics Journey!
 
 I’m immensely proud to share that our team secured both 1st and 2nd positions in the Robotics Competition at TECHNEX 2026, hosted by St. Vincent Pallotti College of Engineering & Technology, Nagpur.
